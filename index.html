@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengenal Gambar AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🤖 Pengenal Objek Gambar AI</h1>
+        <p>Unggah sebuah gambar, dan AI akan mencoba menebak isinya!</p>
+        
+        <!-- Tempat untuk menampilkan gambar yang diunggah -->
+        <img id="gambar-preview" src="#" alt="Preview Gambar Anda" class="hidden">
+        
+        <!-- Input untuk memilih file gambar -->
+        <input type="file" id="input-gambar" accept="image/*">
+        
+        <!-- Tempat untuk menampilkan hasil prediksi AI -->
+        <div id="hasil-prediksi">
+            <p>Menunggu gambar...</p>
+        </div>
+    </div>
+
+    <!-- Memuat library AI (TensorFlow.js dan model MobileNet) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@latest"></script>
+    
+    <!-- Memuat file JavaScript kita -->
+    <script src="script.js"></script>
+</body>
+</html>
